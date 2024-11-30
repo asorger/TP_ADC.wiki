@@ -1,5 +1,8 @@
 Bem-vindo à **Biblioteca Teca-Teca**! Este projeto é um sistema de gerenciamento de livros, empréstimos, leitores e funcionários, tudo acessado e controlado via terminal.
 
+![Foto de exemplo](https://github.com/asorger/TP_ADC/blob/0a33f336aaa6f1ab146e4d2f09fcdeb57aad7c26/img/mejores-bibliotecas.jpg)
+
+
 ### Funcionalidades:
 - Gerenciar livros
 - Gerenciar leitores
